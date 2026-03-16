@@ -7,7 +7,7 @@ public class Main {
         int addend = 1200;
 
         int bonus = 0;
-        if (addend>1000) {
+        if (addend > 1000) {
             bonus = addend / 100;
         }
             int finalBalance = initialBalance + addend + bonus;

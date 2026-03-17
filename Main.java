@@ -12,6 +12,6 @@ public class Main {
         }
             int finalBalance = initialBalance + addend + bonus;
             System.out.println("итог: " + finalBalance);
-            System.out.println("Бонус " + bonus);
+            System.out.println("Бонусы " + bonus);
         }
 }
